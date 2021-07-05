@@ -1,7 +1,0 @@
-* [2021科学上网热推软件熊猫PandaVPN](https://github.com/Blueblueship/VPN-2021-VPN/wiki/2021%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%83%AD%E6%8E%A8%E8%BD%AF%E4%BB%B6%E7%86%8A%E7%8C%ABPandaVPN)
-> * 首先，来说说大家最关心的安全问题。一开始我也有这个顾虑，严谨细致的我发现这家公司的注册地是在塞舌尔，不受五眼联盟，十四眼联盟的监管，在用户的隐私安全上有保障。虚拟 IP 匿名访问互联网，隐匿您的一切互联网行踪。使用 PandaVPN 时，仿佛是您在互联网上披上了隐形斗篷。您在此加密连接后的所有操作都会是100%匿名且不可追溯的，因此您的私人数据将受到有力的保护
-> * 其次，就是价格了。我现在去官网看到在搞限时特惠的活动，买12个赠送12个月，.49/月，可以说很优惠了，直接打了1.9折，还送了额外的时长，真的是闭眼入了。当然，如果你是理智谨慎型，完全可以先入手一个月.99的套餐，体验之后再改选套餐
-> * 说到这里肯定又有朋友追问了，价格是合适了，熊猫VPN使用起来靠谱吗？网速怎么样啊？连上了掉线吗？加载速度如何？我在下载下来软件后，立马就在youtube上测试了，观看youtube的1080P视频流畅无卡顿。这是观看的李子柒的视频，访问快二十分钟了，清晰度和流畅度都满格
-* [如何在手机上玩绝地求生：刺激战场国际服？（保姆式教学）](https://github.com/Blueblueship/VPN-2021-VPN/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E6%89%8B%E6%9C%BA%E4%B8%8A%E7%8E%A9%E7%BB%9D%E5%9C%B0%E6%B1%82%E7%94%9F%EF%BC%9A%E5%88%BA%E6%BF%80%E6%88%98%E5%9C%BA%E5%9B%BD%E9%99%85%E6%9C%8D%EF%BC%9F%EF%BC%88%E4%BF%9D%E5%A7%86%E5%BC%8F%E6%95%99%E5%AD%A6%EF%BC%89)
-* [熊猫VPN怎么样PandaVPN好用吗熊猫加速器是否值得信任](https://github.com/Blueblueship/VPN-2021-VPN/wiki/%E7%86%8A%E7%8C%ABVPN%E6%80%8E%E4%B9%88%E6%A0%B7PandaVPN%E5%A5%BD%E7%94%A8%E5%90%97%E7%86%8A%E7%8C%AB%E5%8A%A0%E9%80%9F%E5%99%A8%E6%98%AF%E5%90%A6%E5%80%BC%E5%BE%97%E4%BF%A1%E4%BB%BB)
-* [熊猫VPN速度测评 PandaVPN熊猫加速器速度够快吗](https://github.com/Blueblueship/VPN-2021-VPN/wiki/%E7%86%8A%E7%8C%ABVPN%E9%80%9F%E5%BA%A6%E6%B5%8B%E8%AF%84--PandaVPN%E7%86%8A%E7%8C%AB%E5%8A%A0%E9%80%9F%E5%99%A8%E9%80%9F%E5%BA%A6%E5%A4%9F%E5%BF%AB%E5%90%97)
