@@ -2,7 +2,7 @@
 
 
 
-* [熊猫VPN速度测评 PandaVPN熊猫加速器速度够快吗](https://github.com/Blueblueship/VPN-2021-VPN/wiki/%E7%86%8A%E7%8C%ABVPN%E9%80%9F%E5%BA%A6%E6%B5%8B%E8%AF%84--PandaVPN%E7%86%8A%E7%8C%AB%E5%8A%A0%E9%80%9F%E5%99%A8%E9%80%9F%E5%BA%A6%E5%A4%9F%E5%BF%AB%E5%90%97)
+* [熊猫VPN速度测评 PandaVPN熊猫加速器速度够快吗](https://github.com/Blueblueship/VPN-2021-VPN/wiki/%E7%86%8A%E8%B2%93VPN%E9%80%9F%E5%BA%A6%E6%B8%AC%E8%A9%95--PandaVPN%E7%86%8A%E8%B2%93%E5%8A%A0%E9%80%9F%E5%99%A8%E9%80%9F%E5%BA%A6%E5%A4%A0%E5%BF%AB%E5%97%8E)
 > * 如果你想在連接VPN的同時擁有高網速，選擇一個對的VPN很重要，一定要選擇一款對網速影響較小的VPN。
 > * 熊貓加速器使得連接上VPN後依然擁有高速的網絡成為現實。在觀看Netflix，Hulu, HBO時都能夠提供舒適流暢的觀影體驗。
 > * 除了超快的網速，熊貓VPN還有嚴格的無日誌政策，也就是說它不會記錄保存用戶的任何信息，在提供速度的同時也保護了用戶的個人隱私和數據安全。 PandaVPN並沒有以犧牲對用戶隱私的投入來確保更快的速度。
