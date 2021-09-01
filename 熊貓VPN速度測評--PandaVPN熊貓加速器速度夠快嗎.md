@@ -6,11 +6,11 @@
 
 
 
-# PandaVPN（熊貓加速器，熊貓VPN）
-###服務器數量：3000+
-###服務器位置：73個國家
-###最大支持設備數量：3
-###流媒體解鎖： NETFLIX, HULU, HBO, AbemaTV, Disney+等平台
+PandaVPN（熊貓加速器，熊貓VPN）
+服務器數量：3000+
+服務器位置：73個國家
+最大支持設備數量：3
+流媒體解鎖： NETFLIX, HULU, HBO, AbemaTV, Disney+等平台
 
 
 
